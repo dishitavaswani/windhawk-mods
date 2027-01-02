@@ -14,50 +14,90 @@
 /*
 # Afterglow Wallpaper
 
-Afterglow lights the screen edges with album colours and turns cover art
-into a textured wallpaper. A compact player sits above the taskbar.
-Music sync follows the playback mix while a Windows media session plays.
+Afterglow takes colours from the current album cover and lights the edges
+of your Windows desktop in time with the music. Keep the centre dark or
+fill it with cover art. A player above the taskbar lets you control playback
+without switching back to your music app.
 
-![Afterglow with sample cover art and playback
-controls](https://raw.githubusercontent.com/dishitavaswani/windhawk-mods/afterglow-screenshots/player.png)
+![Afterglow desktop player with sample artwork](https://raw.githubusercontent.com/dishitavaswani/windhawk-mods/afterglow-screenshots/player.png)
 
-## Getting started
+## Install the beta
 
-Disable other live wallpapers, start music, then press Win+D. Use the player
-to skip tracks, play or pause, jump 15 seconds or drag the timeline. Controls
-depend on the current Windows media session. Desktop icons take priority.
+1. Install [Windhawk](https://windhawk.net/) 2.0 Beta 1 or newer.
+2. While the mod is awaiting human review, open Windhawk **Settings** and
+   enable **Show external mods**. External mods are unreviewed. Read the
+   source before installing.
+3. In **Explore**, search for **Afterglow Wallpaper**. Open it and select
+   **Install**. Disable any other live wallpaper while testing.
+4. Play a song in an app that provides Windows media controls, such as
+   YouTube in Chrome. Press **Win+D** to see the desktop.
 
-Click the palette to style the wallpaper or poster. Choose a thumbnail or turn
-on Compare, select Left or Right and drag the divider. Keep either side to
-apply it. Playback controls remain available during comparisons.
-Close the panel to leave both styles active. Drag the divider on the desktop
-or reopen the palette to cancel the comparison or keep one side.
+To switch back, disable Afterglow in Windhawk and re-enable your previous
+wallpaper if needed. Windhawk handles mod updates.
 
-Open the notification icon for lighting and player layout. Save startup
-defaults in Windhawk. Display 0 spans the desktop with the player on the
-primary monitor. Select a display number to restrict both to one monitor.
+## Try two looks side by side
 
-## Privacy and performance
+Click the **palette** beside the 15-second forward button. Select
+**Wallpaper** and enable **Album artwork** to fill the desktop, or select
+**Cover poster** to style only the small cover above the controls.
 
-The mod makes no network requests and uses no account credentials. Artwork
-and titles come from Windows media sessions, including browser tabs. Missing
-credits can be inferred from titles or matched to another local Spotify
-session. Turn off Now Playing to hide track details when sharing your screen.
+Choose **Original**, **Microdots**, **Codestyle**, **Headliner** or
+**Stitch**. Each surface has its own style. Turn on **Compare**, select
+**Left** and choose a style, then do the same for **Right**. Drag the
+divider to see how each looks against your icons.
 
-Beat detection processes the default output mix, including notifications, in
-memory using WASAPI loopback. No microphone or recording is used. Set Response
-to zero to disable audio analysis. Keep display awake is off by default and
-only applies during active playback. Windhawk manages updates.
+Close the panel to keep the split and continue using the player. Reopen
+the palette to **Keep left**, **Keep right** or cancel. The split lasts
+for the session. To keep a single look after restarting, set the wallpaper
+and poster styles in Windhawk and enable **Use album artwork as wallpaper**
+for a full-screen background.
 
-Afterglow keeps full-size artwork only for active styles and transitions.
-When another window covers the desktop for ten seconds with the settings
-panel closed, Afterglow releases the frame buffer and cached artwork.
+## Playback and personalisation
 
-The player draws at the selected monitor's resolution. Large desktops use
-a lower animation frame rate to reduce CPU use. Display 0 lights the outer
-edges of the combined desktop, including gaps between monitors.
+- **Controls** — Play or pause, skip tracks, jump 15 seconds either way,
+  or drag the timeline and release to seek. Available actions depend on
+  the player. Desktop icons take priority over clicks.
+- **Player** — Click the Afterglow icon in the notification area and open
+  **Player**. Show or hide the cover, song title and artist. Adjust cover
+  size, corner radius, text colour, type sizes, spacing and visibility
+  while paused.
+- **Lighting** — Match the cover or pick your own colours in the floating
+  panel. Tune brightness, colour balance, edge thickness and glow width.
+  Choose Music sync, Drift, Idle breathing or Still. When artwork is
+  missing, try the Iris, Lagoon or Ember fallback palette.
+- **Displays** — In Windhawk, display 0 lights the outer edges of the
+  combined desktop and puts the player on the primary screen. Choose 1
+  for the primary screen alone or 2 and up for other monitors. You can
+  leave space for a camera notch. **Keep display awake** is off by default
+  and only applies during playback.
 
-Developed by dishitavaswani with assistance from OpenAI Codex.
+## Troubleshooting
+
+- **No player or wrong song?** Pause other media tabs and resume the
+  intended track. Check that desktop playback buttons are enabled in
+  Windhawk. A browser or video app can own the current Windows session.
+- **No textures?** Start a track with cover art and check that the
+  selected surface is enabled. Original shows the unfiltered image.
+- **No pulse?** Select Music sync, check that audio is playing through
+  the default output and raise Audio response and Beat intensity.
+
+## Privacy and resource use
+
+The mod runs locally without an account or network requests. Windows
+supplies titles and artwork. Missing artists can be inferred from the
+title or matched to a local Spotify session. Turn off Now Playing to hide
+track details when sharing your screen.
+
+Beat detection analyses the default output mix in memory using WASAPI
+loopback. Notifications can affect the lights. No microphone is used and
+no audio is saved. Set **Audio response** to 0 to disable analysis.
+
+Afterglow keeps full-size artwork for active styles and transitions.
+After ten seconds with the desktop fully covered and the panel closed,
+it releases the frame buffer and cached artwork. Large desktops use a
+lower animation frame rate to reduce CPU use.
+
+MIT licensed. Developed by dishitavaswani with assistance from OpenAI Codex.
 */
 
 // ==/WindhawkModReadme==
