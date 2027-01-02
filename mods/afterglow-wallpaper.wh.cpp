@@ -21,16 +21,11 @@ without switching back to your music app.
 
 ![Afterglow desktop player with sample artwork](https://raw.githubusercontent.com/dishitavaswani/windhawk-mods/afterglow-screenshots/player.png)
 
-## Install the beta
+## Getting started
 
-1. Install [Windhawk](https://windhawk.net/) 2.0 Beta 1 or newer.
-2. While the mod is awaiting human review, open Windhawk **Settings** and
-   enable **Show external mods**. External mods are unreviewed. Read the
-   source before installing.
-3. In **Explore**, search for **Afterglow Wallpaper**. Open it and select
-   **Install**. Disable any other live wallpaper while testing.
-4. Play a song in an app that provides Windows media controls, such as
-   YouTube in Chrome. Press **Win+D** to see the desktop.
+Select **Install** on this page if you haven't installed the mod yet.
+Disable other live wallpapers, play a song in an app with Windows media
+controls such as YouTube in Chrome, then press **Win+D**.
 
 To switch back, disable Afterglow in Windhawk and re-enable your previous
 wallpaper if needed. Windhawk handles mod updates.
@@ -57,14 +52,15 @@ for a full-screen background.
 - **Controls** — Play or pause, skip tracks, jump 15 seconds either way,
   or drag the timeline and release to seek. Available actions depend on
   the player. Desktop icons take priority over clicks.
-- **Player** — Click the Afterglow icon in the notification area and open
+- **Player** — Click the notification icon with the **Afterglow** tooltip and open
   **Player**. Show or hide the cover, song title and artist. Adjust cover
   size, corner radius, text colour, type sizes, spacing and visibility
   while paused.
 - **Lighting** — Match the cover or pick your own colours in the floating
-  panel. Tune brightness, colour balance, edge thickness and glow width.
-  Choose Music sync, Drift, Idle breathing or Still. When artwork is
-  missing, try the Iris, Lagoon or Ember fallback palette.
+  panel. Choose Beats, Drift, Idle or Still. Adjust colour balance,
+  edge thickness and glow width. In Windhawk settings, adjust brightness,
+  choose Music sync (Beats) or Idle breathing (Idle), and select Iris,
+  Lagoon or Ember as the fallback palette for tracks without cover art.
 - **Displays** — In Windhawk, display 0 lights the outer edges of the
   combined desktop and puts the player on the primary screen. Choose 1
   for the primary screen alone or 2 and up for other monitors. You can
